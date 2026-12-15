@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b09">
+<title>Saim.Programmer — Portfolio</title>
+<style>
+:root{--bg:#070b09;--panel:#0d1511;--line:#1d3929;--green:#39ff88;--muted:#9bb3a4;--white:#eafff1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#123322 0,transparent 32%),var(--bg);color:var(--white);font:16px/1.65 ui-monospace,SFMono-Regular,Menlo,monospace}
+a{color:var(--green);text-decoration:none}a:hover{text-shadow:0 0 12px #39ff88}
+.wrap{width:min(1080px,92%);margin:auto}.top{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:15px}.logo{font-weight:900;color:var(--green);letter-spacing:1px}.nav{display:flex;gap:20px;flex-wrap:wrap;font-size:13px}
+.hero{padding:90px 0 70px}.tag{color:var(--green);font-size:13px}.hero h1{font-size:clamp(38px,8vw,76px);line-height:1.05;margin:18px 0}.hero h1 span{color:var(--green);text-shadow:0 0 24px #39ff8855}.lead{max-width:680px;color:var(--muted);font-size:17px}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;border:1px solid var(--green);padding:11px 18px;border-radius:6px;color:var(--green);background:#39ff8810}.btn.primary{background:var(--green);color:#061109;font-weight:800}
+section{padding:48px 0;border-top:1px solid var(--line)}h2{font-size:25px;margin:0 0 22px;color:var(--green)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:linear-gradient(145deg,#101d15,#0a100d);border:1px solid var(--line);border-radius:10px;padding:22px}.card h3{margin:0 0 8px;color:var(--white)}.muted{color:var(--muted)}.price{font-size:25px;color:var(--green);font-weight:900}.terminal{border:1px solid var(--line);border-radius:10px;background:#050806;padding:20px;overflow:auto}.terminal .prompt{color:var(--green)}.price-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.price-item{padding:16px;border:1px solid var(--line);border-radius:8px;background:#0b130e}.price-item strong{display:block;color:var(--green);font-size:22px}footer{padding:30px 0;color:var(--muted);font-size:13px}
+@media(max-width:600px){.top{align-items:flex-start;flex-direction:column}.hero{padding:62px 0 48px}.nav{gap:12px}}
+</style>
+</head>
+<body>
+<header class="wrap top"><a class="logo" href="#">SAIM.PROGRAMMER</a><nav class="nav"><a href="#about">ОБО МНЕ</a><a href="#skills">НАВЫКИ</a><a href="#projects">ПРОЕКТЫ</a><a href="#contact">КОНТАКТЫ</a></nav></header>
+<main class="wrap">
+<div class="hero">
+<div class="tag">[ SYSTEM ONLINE ] · IT-ANSAR</div>
+<h1>Привет, я<br><span>Saim.Programmer</span></h1>
+<p class="lead">Разработчик, который превращает идеи в цифровые проекты. Изучаю программирование, создаю собственные решения и развиваю проекты в IT.</p>
+<div class="buttons"><a class="btn primary" href="#projects">СМОТРЕТЬ ПРОЕКТЫ →</a><a class="btn" href="#contact">СВЯЗАТЬСЯ</a></div>
+</div>
+<section id="about"><h2>01 // Обо мне</h2><div class="terminal"><div><span class="prompt">saim@portfolio:~$</span> whoami</div><p>Саим Дакаев Рахманович</p><div><span class="prompt">saim@portfolio:~$</span> education</div><p>Программирование</p><div><span class="prompt">saim@portfolio:~$</span> team</div><p>IT-Ansar</p></div></section>
+<section id="skills"><h2>02 // Направления</h2><div class="grid"><article class="card"><h3>Разработка</h3><p class="muted">Создание сайтов, цифровых продуктов и практических IT-решений.</p></article><article class="card"><h3>Изучение технологий</h3><p class="muted">Постоянно развиваю навыки программирования и осваиваю новые инструменты.</p></article><article class="card"><h3>Собственные проекты</h3><p class="muted">От идеи и концепции до запуска и развития продукта.</p></article></div></section>
+<section id="projects"><h2>03 // Проекты</h2><div class="grid"><article class="card"><div class="tag">[ ACTIVE PROJECT ]</div><h3>Kyber VPN</h3><p class="muted">Проект VPN с удобным оформлением подписки через Telegram-бота.</p><a class="btn" href="https://t.me/Kybervpnbot" target="_blank" rel="noopener">ОТКРЫТЬ TELEGRAM →</a><h3 style="margin-top:22px">Тарифы</h3><div class="price-list"><div class="price-item">1 месяц<strong>149 ₽</strong></div><div class="price-item">3 месяца<strong>349 ₽</strong></div><div class="price-item">6 месяцев<strong>649 ₽</strong></div><div class="price-item">1 год<strong>999 ₽</strong></div></div></article></div></section>
+<section id="contact"><h2>04 // Контакты</h2><div class="card"><p>Есть идея или предложение по сотрудничеству? Свяжись со мной.</p><p>Телефон: <a href="tel:+79393333838">8-939-333-38-38</a></p><p>Проект Kyber VPN: <a href="https://t.me/Kybervpnbot" target="_blank" rel="noopener">t.me/Kybervpnbot</a></p></div></section>
+</main><footer class="wrap"><span class="prompt">root@saim:~#</span> © 2026 Saim.Programmer · Built with focus & code.</footer>
+</body></html>
